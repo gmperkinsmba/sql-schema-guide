@@ -18,3 +18,7 @@ Unknown business definitions require clarification.
 ## Evaluation fixture
 The included customers, orders, lines, payments, history, tags and bridge rows are fabricated.
 Evaluation checks canonical result values, composite identity, fan-out and latest-history selection.
+
+## Local signing
+
+The optional per-app certificate fingerprint selects the same Keychain identity on each Mac build. The bundle identifier stays fixed. Signing failures stop the build.
